@@ -1,0 +1,17 @@
+name: AbilityJoias
+version: '1.0.0'
+main: com.joias.plugin.JewelsPlugin
+api-version: '1.21'
+author: Claude
+description: Plugin de joias com habilidades, inspirado no Ability SMP
+
+commands:
+  joia:
+    description: Comando principal do sistema de joias
+    usage: /joia <give|menu> [jogador] [joia]
+    aliases: [joias]
+
+permissions:
+  joias.admin:
+    description: Permite dar joias a jogadores
+    default: op
